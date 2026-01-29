@@ -20,5 +20,5 @@ from myapp.views import EmployeeDetials
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/',EmployeeDetials.as_view())
+    path('api/<int:id>/',EmployeeDetials.as_view())
 ]

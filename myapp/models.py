@@ -9,5 +9,5 @@ class Employee(models.Model):
     job = models.CharField(max_length=70)
     sal = models.CharField(max_length=80)
 
-    def __str__(self):
-        return self.name
+    # def __str__(self):
+    #     return self.name
