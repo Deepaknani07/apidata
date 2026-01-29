@@ -6,8 +6,8 @@ import json
 
 # Create your views here.
 class EmployeeDetials(View):
-    def get(self,request,*args, **kwargs): 
-        emp = Employee.objects.get(id=3)
+    def get(self,request,id,*args, **kwargs): 
+        emp = Employee.objects.get(id=id)
         emp_data = {
             'name':emp.name,
             'age':emp.age,
